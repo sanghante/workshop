@@ -43,7 +43,7 @@ If the connection fails, the usual causes are an inactive Go subscription, a mis
 
 ### 3. Clone the workshop repository
 ```bash
-git clone <WORKSHOP_REPO_URL> opencode-workshop
+git clone https://github.com/sanghante/workshop.git opencode-workshop
 cd opencode-workshop
 npm install
 npm test
